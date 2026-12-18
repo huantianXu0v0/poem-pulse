@@ -1,6 +1,14 @@
 # Poempulse · 口述背古诗
 
-**技术栈**：React 18 · TypeScript · Vite 5 · React Router 6（HashRouter） · 阿里云 SSECP 中文背诵评测 · Web Speech API · Vitest
+<p align="center">
+<img src="https://img.shields.io/badge/React-18-61dafb?style=flat-square&labelColor=111827" alt="React 18">
+<img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square" alt="TypeScript">
+<img src="https://img.shields.io/badge/Vite-5-646cff?style=flat-square&labelColor=111827" alt="Vite 5">
+<img src="https://img.shields.io/badge/React%20Router-6%20HashRouter-ca4245?style=flat-square&labelColor=111827" alt="React Router 6 (HashRouter)">
+<img src="https://img.shields.io/badge/%E9%98%BF%E9%87%8C%E4%BA%91%20SSECP-%E4%B8%AD%E6%96%87%E8%83%8C%E8%AF%B5%E8%AF%84%E6%B5%8B-f59e0b?style=flat-square&labelColor=111827" alt="阿里云 SSECP 中文背诵评测">
+<img src="https://img.shields.io/badge/Web%20Speech%20API-7c3aed?style=flat-square" alt="Web Speech API">
+<img src="https://img.shields.io/badge/Vitest-6da3ce?style=flat-square" alt="Vitest">
+</p>
 
 ![Poempulse 手机版首页](docs/screenshots/mobile-home.png)
 
