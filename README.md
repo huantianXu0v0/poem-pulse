@@ -1,4 +1,4 @@
-# Poempulse · 口述背古诗
+<h1 align="center">Poempulse · 口述背古诗</h1>
 
 <p align="center">
 <img src="https://img.shields.io/badge/React-18-61dafb?style=flat-square&labelColor=111827" alt="React 18">
@@ -10,7 +10,24 @@
 <img src="https://img.shields.io/badge/Vitest-6da3ce?style=flat-square" alt="Vitest">
 </p>
 
-![Poempulse 手机版首页](docs/screenshots/mobile-home.png)
+<p align="center">
+<a href="https://sequence-jawed-emit.ngrok-free.dev"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E4%BD%93%E9%AA%8C-ngrok--free.dev-2563eb?style=flat-square&labelColor=111827" alt="在线体验"></a>
+</p>
+
+<p align="center">在线地址：<a href="https://sequence-jawed-emit.ngrok-free.dev">https://sequence-jawed-emit.ngrok-free.dev</a></p>
+
+<p align="center"><b>移动端预览</b></p>
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/screenshots/mobile-home.jpg" alt="Poempulse 移动端首页" width="220"></td>
+    <td align="center"><img src="docs/screenshots/mobile-library.jpg" alt="Poempulse 移动端诗库" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center">首页</td>
+    <td align="center">诗库</td>
+  </tr>
+</table>
 
 ## 如何启动
 
