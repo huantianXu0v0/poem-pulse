@@ -1,0 +1,312 @@
+/* 推荐诗 */
+.featured {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 26px;
+  background: #fcf7ee;
+  box-shadow: 0 2px 4px #20303e08, 0 10px 26px #283b490a;
+}
+
+.featured__art, .featured::after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.featured__art {
+  z-index: -2;
+  object-fit: cover;
+  object-position: 65% 18%;
+  animation: reveal .4s ease;
+}
+
+@keyframes reveal {
+  from { opacity: .4; }
+}
+
+.featured::after {
+  content: "";
+  pointer-events: none;
+  z-index: -1;
+  background: linear-gradient(90deg, #fffaf0c9, #fffaf0a1 34%, transparent 57%);
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px #232b320c;
+}
+
+.featured__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(32px, 3vw, 42px) clamp(34px, 4.6vw, 60px);
+  color: #1e3031;
+}
+
+.featured__label, .featured__actions, .featured__duration {
+  display: flex;
+  align-items: center;
+}
+
+.featured__label {
+  gap: 7px;
+  color: #975025;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .04em;
+}
+
+.featured__label span {
+  margin-left: 8px;
+  padding-left: 15px;
+  border-left: 1px solid #2c35343d;
+  font-size: 13px;
+  line-height: 1.05;
+  font-weight: 400;
+  color: #565953;
+}
+
+.featured h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: clamp(49px, 5.13vw, 69px);
+  margin: 24px 0 8px;
+  font: 700 clamp(40px, 4.2vw, 56px)/1.22 var(--font-serif);
+  letter-spacing: .045em;
+  text-wrap: balance;
+}
+
+.featured h1.is-long { font-size: clamp(26px, 3.05vw, 40px); }
+.featured__author { font-size: 15px; letter-spacing: .08em; }
+.featured__opening {
+  margin: 23px 0 30px;
+  font: 500 clamp(17px, 1.6vw, 21px)/1.6 var(--font-serif);
+  letter-spacing: .06em;
+}
+.featured__actions { gap: 12px; }
+.featured__actions .btn { border-radius: 99px; padding-inline: 21px; }
+.featured__actions .btn--primary { padding-inline: 25px; gap: 14px; }
+
+.featured__duration {
+  position: absolute;
+  right: 22px;
+  bottom: 21px;
+  padding: 7px 14px;
+  border-radius: 99px;
+  font-size: 12px;
+  background: #ffffffe0;
+  backdrop-filter: blur(14px);
+  color: #36403f;
+  box-shadow: 0 1px 4px #1821310c;
+}
+
+/* 诗库工具栏 */
+.library-section { margin-top: 38px; }
+.library-head, .library-toolbar, .library-head h2, .search-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.library-head, .library-toolbar { justify-content: space-between; }
+.library-head h2 { font-size: 26px; letter-spacing: .01em; }
+.library-head h2 span { font-size: 13px; font-weight: 400; color: var(--ink-muted); }
+.library-toolbar { margin: 17px 0 20px; }
+.library-filters span { font-size: 12px; color: var(--ink-muted); }
+.view-switch button { width: 36px; padding: 0; }
+
+.search-box {
+  gap: 8px;
+  width: 300px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--ink-faint);
+  box-shadow: 0 1px 2px #1d344309;
+}
+.search-box:focus-within { border-color: var(--jade-500); box-shadow: 0 0 0 3px #28717421; }
+.search-box input {
+  border: 0;
+  outline: none;
+  min-width: 0;
+  flex: 1;
+  height: 38px;
+  background: transparent;
+  font-size: 14px;
+  color: var(--ink);
+}
+.search-box input::-webkit-search-cancel-button { display: none; }
+.search-box__clear { padding: 5px; border-radius: 50%; background: var(--paper-deep); }
+
+/* 卡片与列表共用同一个链接 */
+.poem-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.poem-card {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: "title image" "opening opening" "footer footer";
+  gap: 15px 12px;
+  padding: 21px 23px 17px;
+  border: 1px solid #1e2d3b14;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 2px 4px #23334505, 0 5px 14px #23334503;
+  transition: transform .25s var(--ease), box-shadow .25s, border-color .25s;
+}
+@media (hover: hover) {
+  .poem-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-sm);
+    border-color: #18545834;
+  }
+}
+.poem-card:active { transform: scale(.988); }
+.poem-card__body { grid-area: title; }
+.poem-card h3 {
+  font: 700 23px/1.35 var(--font-serif);
+  letter-spacing: .035em;
+  text-wrap: balance;
+}
+.poem-card__body p { margin-top: 7px; font-size: 13px; color: var(--ink-muted); }
+.poem-card__image {
+  grid-area: image;
+  width: 72px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+.poem-card__opening {
+  grid-area: opening;
+  font: 16px/1.6 var(--font-serif);
+  color: var(--ink-soft);
+}
+.poem-card__footer {
+  grid-area: footer;
+  align-self: end;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid #26364612;
+  font-size: 12px;
+  color: var(--ink-faint);
+}
+.poem-card__footer svg { margin-left: auto; }
+.status-badge { display: inline-flex; align-items: center; gap: 6px; }
+.status-badge::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #bfc6cc;
+}
+.status-badge--practicing { color: var(--warning-strong); }
+.status-badge--mastered { color: var(--success-strong); }
+.status-badge--practicing::before { background: var(--warning); }
+.status-badge--mastered::before { background: var(--success); }
+.poem-list { display: grid; gap: 8px; }
+.poem-list .poem-card {
+  padding: 15px 20px;
+  grid-template-areas: "image title opening footer";
+  grid-template-columns: auto 1fr 1.25fr auto;
+  border-radius: 15px;
+}
+.poem-list .poem-card__image { width: 49px; }
+.poem-list h3 { font-size: 19px; }
+.poem-list .poem-card__footer { border: 0; padding: 0; align-self: center; }
+
+.library-more, .library-end, .library-empty {
+  margin: 32px auto 0;
+  display: grid;
+  gap: 14px;
+  justify-items: center;
+  text-align: center;
+  color: var(--ink-muted);
+  font-size: 13px;
+}
+.library-empty { padding: 34px 12px; line-height: 1.65; }
+.library-empty h3 { color: var(--ink); font-size: 21px; }
+
+@media (max-width: 980px) {
+  .poem-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .poem-list .poem-card__opening { display: none; }
+  .poem-list .poem-card {
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas: "image title footer";
+  }
+  .featured::after { background: linear-gradient(90deg, #fffaf0ed, #fffaf0ca 47%, transparent 73%); }
+}
+
+@media (min-width: 621px) and (max-width: 820px) {
+  .featured h1 { max-width: 315px; }
+  .featured h1.is-long { max-width: 280px; }
+}
+
+@media (max-width: 720px) {
+  .library-section { margin-top: 26px; }
+  .library-head h2 { font-size: 23px; gap: 8px; }
+  .library-head h2 span { font-size: 12px; }
+  .search-box { width: 55%; padding-inline: 9px; gap: 5px; }
+  .search-box input { font-size: 16px; height: 36px; }
+  .search-box input::placeholder { font-size: 13px; }
+  .library-toolbar { margin: 14px 0; }
+  .library-filters button { padding-inline: 10px; }
+  .poem-card { padding: 16px 17px 14px; gap: 12px; }
+  .poem-card h3 { font-size: 21px; }
+  .poem-card__image { width: 60px; }
+  .poem-card__opening { font-size: 15px; }
+  .poem-card__footer { gap: 9px; padding-top: 12px; }
+  .poem-list .poem-card {
+    grid-template-columns: 1fr;
+    grid-template-areas: "title" "footer";
+    gap: 9px;
+    padding: 14px 17px;
+  }
+  .poem-list .poem-card__body { display: flex; align-items: baseline; gap: 10px; }
+  .poem-list .poem-card__body p { white-space: nowrap; margin: 0; }
+  .poem-list .poem-card__image { display: none; }
+}
+
+/* 竖卡的上半部保留山水主体，文字使用独立的留白区 */
+@media (max-width: 620px) {
+  .featured {
+    --art-height: clamp(186px, 55vw, 268px);
+    padding-top: var(--art-height);
+    border-radius: 22px;
+  }
+  .featured__art { height: calc(var(--art-height) + 40px); object-position: 84% 50%; }
+  .featured::after {
+    background: linear-gradient(transparent calc(var(--art-height) - 54px), #fcf7ee calc(var(--art-height) + 21px));
+  }
+  .featured__content { align-items: center; text-align: center; padding: 18px 12px 24px; }
+  .featured__label { font-size: 13px; gap: 5px; }
+  .featured__label span { font-size: 12px; }
+  .featured h1 { margin: 15px 0 6px; font-size: clamp(29px, 8.4vw, 38px); min-height: clamp(36px, 10.25vw, 47px); }
+  .featured h1.is-long { font-size: clamp(22px, 6.3vw, 30px); }
+  .featured__author { font-size: 13px; }
+  .featured__opening { margin: 15px 0 22px; font-size: clamp(15px, 4.3vw, 19px); letter-spacing: .02em; }
+  .featured__actions { gap: 10px; }
+  .featured__actions .btn { padding-inline: clamp(14px, 5.3vw, 26px); }
+  .featured__duration { right: 14px; top: 14px; bottom: auto; padding: 6px 11px; font-size: 11px; }
+  .poem-grid { grid-template-columns: 1fr; gap: 12px; }
+  .library-filters { width: 100%; }
+  .library-filters button { padding: 0; flex: 1; gap: 4px; }
+  .view-switch button { width: 31px; }
+  .library-toolbar { gap: 8px; }
+}
+
+@media (max-width: 409px) {
+  .library-filters span { display: none; }
+  .library-filters button { font-size: 12px; }
+}
+
+@media (max-width: 380px) {
+  .library-head { gap: 6px; }
+  .search-box input::placeholder { font-size: 11px; }
+  .poem-card__footer { font-size: 11px; }
+}

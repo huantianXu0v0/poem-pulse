@@ -1,0 +1,27 @@
+{
+  "name": "Poempulse · 口述背古诗",
+  "short_name": "Poempulse",
+  "description": "面向小学生的古诗词口述背诵练习：选一首诗，合上书整首背出来，卡住时有三类提示，背完逐句检查。",
+  "lang": "zh-CN",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f7f9",
+  "theme_color": "#f6f7f9",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

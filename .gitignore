@@ -1,0 +1,18 @@
+node_modules/
+dist/
+dist-ssr/
+.vite/
+coverage/
+
+# 本地验证产物
+tmp-screens/
+tmp-*.txt
+scripts/.tmp-*
+
+# 环境变量与系统文件
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.local
