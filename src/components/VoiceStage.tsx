@@ -207,8 +207,8 @@ export function VoiceStage({
   let bottomMessage = '还没有开始';
 
   if (status === 'starting') {
-    centerMessage = '正在打开麦克风';
-    bottomMessage = '正在准备麦克风';
+    centerMessage = '正在准备麦克风，请稍等';
+    bottomMessage = '看到「正在听你背诵」后再开始背';
   } else if (listening) {
     centerMessage = '慢慢来，我在听';
     bottomMessage = '正在听你背诵';
