@@ -1,3 +1,8 @@
+<p align="center">
+<a href="./README.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-CN-16a34a?style=flat-square&labelColor=111827" alt="中文"></a>
+<a href="./README-en.md"><img src="https://img.shields.io/badge/English-EN-64748b?style=flat-square&labelColor=111827" alt="English"></a>
+</p>
+
 <h1 align="center">Poempulse · 口述背古诗</h1>
 
 <p align="center">
