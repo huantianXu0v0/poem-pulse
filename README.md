@@ -16,16 +16,15 @@
 
 <p align="center">在线地址：<a href="https://sequence-jawed-emit.ngrok-free.dev">https://sequence-jawed-emit.ngrok-free.dev</a></p>
 
-<p align="center"><b>移动端预览</b></p>
-
-<table align="center">
+<table align="center" style="border: none; border-collapse: collapse;">
   <tr>
-    <td align="center"><img src="docs/screenshots/mobile-home.jpg" alt="Poempulse 移动端首页" width="220"></td>
-    <td align="center"><img src="docs/screenshots/mobile-library.jpg" alt="Poempulse 移动端诗库" width="220"></td>
+    <td align="center" style="border: none;"><img src="docs/screenshots/mobile-home.jpg" alt="Poempulse 移动端首页" width="200"></td>
+    <td align="center" style="border: none;"><img src="docs/screenshots/mobile-library.jpg" alt="Poempulse 移动端诗库" width="200"></td>
+    <td align="center" style="border: none;"><img src="docs/screenshots/web-home.png" alt="Poempulse Web 端网页版" width="480"></td>
   </tr>
   <tr>
-    <td align="center">首页</td>
-    <td align="center">诗库</td>
+    <td colspan="2" align="center" style="border: none;"><b>移动端</b></td>
+    <td align="center" style="border: none;"><b>Web 端</b></td>
   </tr>
 </table>
 
